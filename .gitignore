@@ -1,0 +1,64 @@
+# =================
+# Sistem Dosyaları
+# =================
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# ===========
+# IDE/Editör
+# ===========
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =================
+# Python Dosyaları
+# =================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+
+venv/
+env/
+.venv/
+backend/.venv/
+
+# =========
+# Modeller
+# =========
+*.pt
+*.pth
+
+# =====================
+# Veri dosyaları (CSV)
+# =====================
+backend/data/*.csv
+
+# ====================
+# Node / React / Vite
+# ====================
+node_modules/
+frontend/node_modules/
+
+dist/
+frontend/dist/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===============
+# Gizli dosyalar
+# ===============
+.env
+.env.*
+*.log
+*.tmp
+temp.txt
